@@ -75,3 +75,18 @@ widthOfBox = 50.90;
 heightOfBox = 25.489;
 // Console.WriteLine(lengthOfBox,widthOfBox,heightOfBox); // the right way to print multiple variables is to use string interpolation or concatenation
 Console.WriteLine($"Length: {lengthOfBox}, Width: {widthOfBox}, Height: {heightOfBox}");
+
+var studentName = "Helen"; // var is a keyword that allows the compiler to infer the data type of the variable based on the assigned value(implicitly typed variable)
+Console.WriteLine(studentName);
+
+var message = "Hello World!";
+Console.WriteLine(message);
+//message = 10.703m;  // var variable can be reassigned to a different value but the new value must be compatible with the original data type
+//Console.WriteLine(message);
+
+string name = "Bob";
+int numOfMessages = 3;
+decimal temperature = 34.4m;
+Console.Write("Hello " + name + "! You have " + numOfMessages + " messages in your inbox. The temperature is " + temperature + " Celsius.");
+
+Console.WriteLine(34.40M);
