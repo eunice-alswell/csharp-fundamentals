@@ -51,35 +51,58 @@ Calculate the annual salary.
 
  //Solution
 
-Console.Write("Enter employee name: ");
-string employeeName = Console.ReadLine()!; // the exclamation mark at the end of the readline method indicates that employee name is non-nullable variable and required input from the user
+// Console.Write("Enter employee name: ");
+// string employeeName = Console.ReadLine()!; // the exclamation mark at the end of the readline method indicates that employee name is non-nullable variable and required input from the user
 
-Console.Write("Enter employee Age: ");
-int employeeAge = int.Parse(Console.ReadLine()!);
+// Console.Write("Enter employee Age: ");
+// int employeeAge = int.Parse(Console.ReadLine()!);
 
-Console.Write("Enter employee monthly Salary: ");
-decimal employeeMonthlySalary = decimal.Parse(Console.ReadLine()!);
+// Console.Write("Enter employee monthly Salary: ");
+// decimal employeeMonthlySalary = decimal.Parse(Console.ReadLine()!);
 
 
-Console.Write("Which department does the employee belongs: ");
-string employeeDepartment = Console.ReadLine()!;
+// Console.Write("Which department does the employee belongs: ");
+// string employeeDepartment = Console.ReadLine()!;
 
-Console.Write("Is employee still employed (type Yes/No): ");
-string isEmployed = Console.ReadLine()!;
+// Console.Write("Is employee still employed (type Yes/No): ");
+// string isEmployed = Console.ReadLine()!;
 
-decimal employeeAnnualSalary = employeeMonthlySalary * 12;
+// decimal employeeAnnualSalary = employeeMonthlySalary * 12;
 
-Console.WriteLine(" ");
-Console.WriteLine("Employee Basic Information");
-Console.WriteLine("---------------------------");
+// Console.WriteLine(" ");
+// Console.WriteLine("Employee Basic Information");
+// Console.WriteLine("---------------------------");
 
-Console.WriteLine($"Name: {employeeName}");
-Console.WriteLine($"Age: {employeeAge}");
-Console.WriteLine($"Salary: GHS {employeeMonthlySalary}");
-Console.WriteLine($"Department: {employeeDepartment}");
-Console.WriteLine($"Employed: {isEmployed}");
-Console.WriteLine($"Annual Salary: GHS {employeeAnnualSalary}");
+// Console.WriteLine($"Name: {employeeName}");
+// Console.WriteLine($"Age: {employeeAge}");
+// Console.WriteLine($"Salary: GHS {employeeMonthlySalary}");
+// Console.WriteLine($"Department: {employeeDepartment}");
+// Console.WriteLine($"Employed: {isEmployed}");
+// Console.WriteLine($"Annual Salary: GHS {employeeAnnualSalary}");
 
+// struct datatype
+DateTime today;
+DateTime dayOne;
+today = new DateTime(2026,08,31,0,0,0);
+dayOne = today;
+Console.WriteLine($"today before: {today}");
+dayOne =  new DateTime(2026,07,30,0,7,0);
+Console.WriteLine(dayOne);
+
+Console.WriteLine($"today after dayone update: {today}"); // today didn't change because when you assign one value type variable to another, the system performs a bitwise copy of the data.
+
+Product firstP = new Product{price=21.00m};
+Product secondP = firstP;
+
+secondP.price = 20.50m;
+Console.WriteLine($"first product price: {firstP.price} \n second product price:{secondP.price}"); 
+
+public class Product
+{
+    public decimal price{get;set;}
+    
+}
+//When you assign one reference variable to another, you are copying the memory address, not the object itself
 
 
 
