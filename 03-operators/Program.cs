@@ -16,6 +16,8 @@ Console.WriteLine($"multiplication:{a*b}");
 Console.WriteLine($"Divion:{a/b}");
 Console.WriteLine($"module/Remainder:{a%b}");
 
+Console.WriteLine(a^b);
+
 Console.WriteLine(" ");
 
 // 2: Assignment operators
@@ -44,6 +46,8 @@ Console.WriteLine(age != 30); // not equal to
 Console.WriteLine(age < 30); // less than
 Console.WriteLine(age <= 30); // less than or equal to
 Console.WriteLine(age >= 30); // greater than or equal to
+
+
 
 // comparison operators returns boolean values and check the truthfulness of a statement
  Console.WriteLine(" ");
